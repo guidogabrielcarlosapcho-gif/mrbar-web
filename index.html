@@ -2,9 +2,9 @@
 <html lang="es-PE">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Barra Móvil en Ica con Bartender para Eventos | MR BAR desde S/450</title>
-<meta name="description" content="Alquiler de barra móvil de coctelería con bartender en Ica para cumpleaños, quinceañeros, bodas y eventos corporativos. Paquetes de 5 horas desde S/450. Cotiza por WhatsApp.">
+<meta name="description" content="Alquiler de barra móvil de coctelería con bartender en Ica para cumpleaños, quinceañeros, bodas y eventos corporativos. Paquetes de 5 horas desde S/450. Cotiza en línea y reserva por WhatsApp.">
 <!-- TODO: cambiar https://guidogabrielcarlosapcho-gif.github.io/mrbar-web/ por el dominio real cuando exista (canonical, og:url, og:image y JSON-LD) -->
 <link rel="canonical" href="https://guidogabrielcarlosapcho-gif.github.io/mrbar-web/">
 <meta name="theme-color" content="#0F3B2E">
@@ -12,16 +12,24 @@
 <meta name="geo.region" content="PE-ICA">
 <meta name="geo.placename" content="Ica">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:site_name" content="MR BAR">
 <meta property="og:title" content="MR BAR · Barra móvil con bartender en Ica">
-<meta property="og:description" content="Coctelería a donde vayas. Barras móviles con bartender para tu evento en Ica. Paquetes desde S/450.">
+<meta property="og:description" content="Coctelería a donde vayas. Barras móviles con bartender para tu evento en Ica. Paquetes desde S/450. Cotiza en línea.">
 <meta property="og:url" content="https://guidogabrielcarlosapcho-gif.github.io/mrbar-web/">
-<link rel="icon" href="icono.png">
 <meta property="og:image" content="https://guidogabrielcarlosapcho-gif.github.io/mrbar-web/og-mrbar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Barra móvil MR BAR con cócteles servidos en un evento en Ica">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icono.png">
+<link rel="apple-touch-icon" href="icono.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/poster-shaker-720.webp" imagesrcset="media/poster-shaker-400.webp 400w, media/poster-shaker-720.webp 720w" imagesizes="(min-width:900px) 340px, 62vw" fetchpriority="high">
 
 <script type="application/ld+json">
 {
@@ -38,6 +46,12 @@
   "priceRange": "S/450 - S/720",
   "currenciesAccepted": "PEN",
   "paymentAccepted": "Yape, Plin",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "23:00"
+  },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Ica",
@@ -72,312 +86,1075 @@
   "mainEntity": [
     {"@type": "Question", "name": "¿Cuánto cuesta alquilar una barra móvil con bartender en Ica?",
      "acceptedAnswer": {"@type": "Answer", "text": "Nuestros paquetes de solo servicio por 5 horas en el Cercado de Ica cuestan S/450 (Básico, hasta 120 invitados), S/550 (Estándar, hasta 250) y S/720 (Premium, hasta 400). Cada hora extra cuesta S/100."}},
-    {"@type": "Question", "name": "¿Qué significa «solo servicio»? ¿Ustedes llevan los tragos?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Solo servicio incluye la barra, el bartender, la preparación de cócteles y los elementos del paquete; tú pones los insumos. Si prefieres, ofrecemos servicio completo: compramos los insumos y los cobramos a precio de boleta, más un cargo de S/50, S/70 o S/100 según el paquete."}},
+    {"@type": "Question", "name": "¿Qué incluye el precio?",
+     "acceptedAnswer": {"@type": "Answer", "text": "En la modalidad «solo servicio»: barra, bartender, letras luminosas BAR, licuadora, montaje, desmontaje y servicio durante las horas contratadas. No incluye licores, mixers, hielo, fruta, jarabes ni decoración."}},
+    {"@type": "Question", "name": "¿Y si quiero que ustedes compren todo?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Es el servicio completo: precio del paquete + insumos a precio de boleta + un cargo de compra y movilidad de S/50 (Básico), S/70 (Estándar) o S/100 (Premium)."}},
     {"@type": "Question", "name": "¿Cómo reservo la fecha?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos por WhatsApp al 961 655 162, te confirmamos disponibilidad y separas tu fecha con S/ 50 de adelanto por Yape. El saldo se paga el día del evento."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos por WhatsApp al 961 655 162, te confirmamos disponibilidad y separas tu barra con S/ 50 de adelanto por Yape o Plin. El saldo se paga el día del evento."}},
     {"@type": "Question", "name": "¿Atienden eventos fuera de Ica?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Por ahora atendemos solo en Ica: Cercado y distritos como La Tinguiña, Parcona, Subtanjalla, Los Aquijes, Pueblo Nuevo, Salas, Santiago y Huacachina. Escríbenos por WhatsApp para confirmar tu zona."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "Por ahora atendemos solo en Ica: Cercado y sus distritos, como La Tinguiña, Parcona, Subtanjalla, Los Aquijes o Salas."}},
     {"@type": "Question", "name": "¿Cuántos cócteles diferentes puedo ofrecer?",
      "acceptedAnswer": {"@type": "Answer", "text": "De 3 a 4 cócteles en el paquete Básico, de 4 a 5 en el Estándar y una carta personalizada de hasta 8 cócteles en el Premium."}},
-    {"@type": "Question", "name": "¿Qué tipo de eventos atienden?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Cumpleaños, quinceañeros, bodas, eventos corporativos y aniversarios, en casas, locales, campestres o bodegas."}},
+    {"@type": "Question", "name": "¿Ofrecen cócteles sin alcohol?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí. Toda la carta se puede preparar sin alcohol, y a menores de edad se les sirve siempre sin alcohol."}},
     {"@type": "Question", "name": "¿Puedo extender el servicio si la fiesta se alarga?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Sí, cada hora adicional cuesta S/100, sujeto a coordinación el mismo día."}}
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí, cada hora adicional cuesta S/100. Se puede contratar al cotizar o pedir durante el evento."}}
   ]
 }
 </script>
 
 <style>
 :root{
-  --verde:#0F3B2E;--verde-2:#164a3a;--marfil:#F4EDE1;--naranja:#F2A541;--laton:#B08D57;
-  --texto:#1d2a25;--suave:#5b6a63;--radio:14px;
+  --verde:#0F3B2E; --verde2:#185243; --verde-osc:#0A2A20; --marfil:#F4EDE1; --crema:#FBF6EC; --arena:#EFE6D6;
+  --naranja:#F2A541; --naranja2:#F7C06B; --laton:#B08D57; --laton-osc:#7A5B26;
+  --tinta:#16241E; --tinta2:#4F5F57; --linea:#E3D8C4; --card:#fff;
+  --r:20px; --hd:64px;
+  --tit:"Playfair Display",Georgia,"Times New Roman",serif; --txt:"Montserrat","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  --sombra:0 14px 40px rgba(10,42,32,.14);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--marfil);color:var(--texto);line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 16px/1.6 var(--txt);overflow-x:clip}
+img,svg,video{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--tit);margin:0;line-height:1.08;letter-spacing:-.01em;color:var(--verde)}
+h1{font-size:clamp(2.25rem,9vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.8rem,6.2vw,2.9rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-section{padding:56px 0}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;color:var(--verde)}
-h2{font-size:1.8rem;margin-bottom:8px}
-.sub{color:var(--suave);margin-bottom:28px}
-.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--laton);font-weight:700}
-
-/* Botones: el naranja se usa SOLO en CTA */
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--naranja);color:#1b1b1b;font-weight:700;text-decoration:none;padding:15px 24px;border-radius:999px;font-size:1.02rem;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn svg{width:22px;height:22px}
-.link{color:var(--marfil);font-weight:600}
-
-/* Header */
-header{background:var(--verde);color:var(--marfil)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;max-width:1080px;margin:0 auto}
-.logo{font-family:Georgia,serif;font-weight:700;font-size:1.3rem;letter-spacing:.06em;text-decoration:none}
-.logo span{color:var(--laton)}
-.nav nav{display:none;gap:22px;font-size:.95rem}
-.nav nav a{text-decoration:none;opacity:.9}
-
-/* Hero */
-.hero{background:var(--verde);color:var(--marfil);padding:28px 0 56px}
-.hero h1{color:var(--marfil);font-size:2.05rem;margin:10px 0 14px}
-.hero p.lead{font-size:1.1rem;opacity:.92;margin-bottom:24px;max-width:560px}
-.hero .grid{display:grid;gap:28px;align-items:center}
-.hero ul{list-style:none;margin:22px 0 0;display:grid;gap:6px;font-size:.96rem}
-.hero li::before{content:"✓ ";color:var(--laton);font-weight:700}
-.foto{background:repeating-linear-gradient(45deg,rgba(176,141,87,.15) 0 12px,transparent 12px 24px);border:2px dashed var(--laton);border-radius:var(--radio);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--laton);font-size:.9rem;padding:16px}
-.foto.ancha{aspect-ratio:16/9}
-.logo img{display:block;height:46px;width:auto}
-.imgref{margin:0}
-.imgref img{display:block;width:100%;height:auto;border-radius:var(--radio);box-shadow:0 14px 34px rgba(0,0,0,.28)}
-.imgref figcaption{font-size:.75rem;opacity:.7;margin-top:6px;text-align:right}
-
-/* Paquetes */
-.cards{display:grid;gap:18px}
-.card{background:#fff;border-radius:var(--radio);padding:26px 22px;border:1px solid #e6dccb;position:relative}
-.card.dest{border:2px solid var(--laton)}
-.badge{position:absolute;top:-12px;left:22px;background:var(--laton);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.05em}
-.card h3{font-size:1.35rem}
-.precio{font-size:2.2rem;font-weight:800;color:var(--verde);margin:6px 0 2px;font-family:Georgia,serif}
-.precio small{font-size:.9rem;font-weight:400;color:var(--suave);font-family:system-ui,sans-serif}
-.card ul{list-style:none;margin:14px 0 0;display:grid;gap:7px;font-size:.96rem}
-.card li::before{content:"• ";color:var(--laton);font-weight:700}
-.nota{background:#fff;border-left:4px solid var(--laton);padding:16px 18px;border-radius:8px;margin-top:22px;font-size:.95rem}
-.nota p+p{margin-top:6px}
-
-/* Pasos */
-.pasos{display:grid;gap:16px;counter-reset:p}
-.paso{background:#fff;border-radius:var(--radio);padding:22px;border:1px solid #e6dccb}
-.paso::before{counter-increment:p;content:counter(p);display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--verde);color:var(--marfil);align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
-.paso h3{font-size:1.15rem;margin-bottom:4px}
-
-/* Eventos */
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--verde);outline-offset:2px;box-shadow:0 0 0 2px var(--naranja);border-radius:8px}
+.oscuro :focus-visible,.hd :focus-visible,footer :focus-visible,dialog :focus-visible{outline-color:var(--naranja);box-shadow:0 0 0 2px var(--verde-osc)}
+.salta{position:absolute;left:-999px;top:8px;background:var(--naranja);color:#1b1b1b;padding:10px 16px;border-radius:10px;font-weight:700;z-index:100}
+.salta:focus{left:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+section{padding:64px 0;scroll-margin-top:var(--hd)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 .76rem/1 var(--txt);letter-spacing:.12em;text-transform:uppercase;color:var(--laton-osc);margin-bottom:14px}
+.kicker::before{content:"";width:24px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--naranja),var(--laton))}
+.oscuro .kicker{color:var(--naranja2)}
+.lede{color:var(--tinta2);font-size:1.05rem;max-width:60ch;margin-top:14px}
 .oscuro{background:var(--verde);color:var(--marfil)}
-.oscuro h2,.oscuro h3{color:var(--marfil)}
-.oscuro .sub{color:#cfd9d3}
-.eventos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.evento{background:var(--verde-2);border:1px solid rgba(176,141,87,.4);border-radius:var(--radio);padding:18px}
-.evento h3{font-size:1.05rem;margin-bottom:4px}
-.evento p{font-size:.9rem;opacity:.88}
+.oscuro h1,.oscuro h2,.oscuro h3{color:var(--marfil)}
+.oscuro .lede{color:#D5E0DA}
+.arena{background:var(--arena)}
+/* Palabra resaltada sobre recuadro naranja (igual que en los videos de MR BAR) */
+.res{position:relative;display:inline-block;color:var(--verde);padding:0 .14em;z-index:0;white-space:nowrap}
+.res::before{content:"";position:absolute;inset:.1em 0 .04em;background:var(--naranja);border-radius:.1em;z-index:-1;transform-origin:left;transform:scaleX(1)}
+.js .rev .res::before{transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.8,.2,1) .25s}
+.js .rev.in .res::before{transform:scaleX(1)}
 
-/* Cobertura */
-.zonas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.zonas span{background:#fff;border:1px solid #e6dccb;border-radius:999px;padding:6px 14px;font-size:.92rem}
-.zonas span.base{background:var(--verde);color:var(--marfil);border-color:var(--verde)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:14px;border:2px solid transparent;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s;text-align:center;line-height:1.2}
+.btn:active{transform:scale(.98)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-p{background:var(--naranja);color:#1b1b1b;box-shadow:0 8px 22px rgba(242,165,65,.32)}
+.btn-p:hover{background:var(--naranja2);transform:translateY(-2px)}
+.btn-s{background:transparent;border-color:var(--verde);color:var(--verde)}
+.btn-s:hover{background:rgba(15,59,46,.07)}
+.oscuro .btn-s{border-color:rgba(244,237,225,.7);color:var(--marfil)}
+.oscuro .btn-s:hover{background:rgba(244,237,225,.1)}
+.legal-alc{font-size:.8rem;font-weight:600;letter-spacing:.01em}
 
-/* FAQ */
-details{background:#fff;border:1px solid #e6dccb;border-radius:10px;margin-bottom:10px;padding:0 18px}
-summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;position:relative;padding-right:28px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:0;top:12px;font-size:1.4rem;color:var(--laton)}
-details[open] summary::after{content:"–"}
-details p{padding:0 0 16px;color:var(--suave)}
+/* ——— Barra de progreso ——— */
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--naranja),var(--laton));z-index:60}
 
-/* CTA final + footer */
-.final{text-align:center}
-.final p{margin:8px auto 22px;max-width:520px}
-footer{background:#0a2a20;color:#cfd9d3;padding:32px 0 96px;font-size:.92rem}
-footer a{color:var(--marfil)}
-footer .redes{display:flex;flex-wrap:wrap;gap:16px;margin:10px 0}
+/* ——— Cabecera ——— */
+.hd{position:sticky;top:0;z-index:50;height:var(--hd);background:#103A2E;border-bottom:1px solid rgba(176,141,87,.35);color:var(--marfil)}
+.hd .wrap{height:100%;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;text-decoration:none;flex:none}
+.logo img{height:44px;width:auto}
+.nav{display:none;gap:22px;margin-left:18px;font-weight:500;font-size:.93rem}
+.nav a{text-decoration:none;color:#D5E0DA;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover,.nav a.act{color:#fff;border-color:var(--naranja)}
+.hd .btn{margin-left:auto;min-height:42px;padding:0 16px;font-size:.92rem}
+.menu-btn{width:44px;height:44px;border-radius:12px;border:1.5px solid rgba(244,237,225,.4);background:transparent;display:grid;place-items:center;flex:none}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;background:var(--marfil);border-radius:2px;position:relative;transition:transform .25s,background .25s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded=true] span{background:transparent}
+.menu-btn[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.menu{position:fixed;left:0;right:0;top:var(--hd);background:var(--verde);border-bottom:1px solid rgba(176,141,87,.4);padding:8px 18px 18px;display:grid;z-index:49;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.menu a{color:var(--marfil);text-decoration:none;font-weight:600;padding:14px 4px;border-bottom:1px solid rgba(244,237,225,.12)}
 
-/* WhatsApp flotante */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--naranja);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+/* ——— Inicio ——— */
+.hero{padding:36px 0 56px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 30%,var(--verde2) 0%,var(--verde) 60%)}
+.hero::before{content:"";position:absolute;right:-160px;top:-140px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(242,165,65,.22),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:36px;align-items:center}
+.hero h1{color:var(--marfil)}
+.hero-cta{display:grid;gap:10px;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{font-size:.82rem;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid rgba(176,141,87,.6);background:rgba(244,237,225,.06);color:var(--marfil)}
+.vid-card{position:relative;width:min(62vw,340px);margin:0 auto;aspect-ratio:9/16;border-radius:28px;overflow:hidden;border:2px solid var(--laton);box-shadow:10px 10px 0 rgba(242,165,65,.9),0 30px 60px rgba(0,0,0,.4);background:#0b241c;transform:rotate(1.5deg)}
+.vid-card video,.vid-card img{width:100%;height:100%;object-fit:cover}
+.vid-card .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;text-align:center}
+.vid-card .cap b{display:block;font:700 1.05rem/1.2 var(--tit);margin-bottom:6px}
+.vid-ctl{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center}
+.vid-ctl svg{width:18px;height:18px}
+.hero-vis{position:relative}
+.sello{position:absolute;z-index:2;background:var(--marfil);color:var(--verde);font-weight:700;font-size:.8rem;padding:9px 13px;border-radius:12px;border:1.5px solid var(--verde);box-shadow:4px 4px 0 var(--naranja);animation:flota 4s ease-in-out infinite}
+.sello.a{left:max(0px,calc(50% - 215px));top:12%}
+.sello.b{right:max(0px,calc(50% - 215px));bottom:22%;animation-delay:-2s}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ——— Cinta ——— */
+.cinta{background:var(--naranja);color:#1b1b1b;overflow:hidden;border-block:1.5px solid var(--verde);padding:12px 0}
+.cinta-in{display:flex;gap:0;width:max-content;animation:cinta 32s linear infinite}
+.cinta:hover .cinta-in{animation-play-state:paused}
+.cinta span{font:700 .95rem/1 var(--txt);text-transform:uppercase;letter-spacing:.08em;padding:0 18px;white-space:nowrap}
+.cinta span::after{content:"✦";margin-left:36px;color:var(--verde)}
+@keyframes cinta{to{transform:translateX(-50%)}}
+
+/* ——— Cifras ——— */
+.cifras{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.cifra{background:var(--card);border:1.5px solid var(--linea);border-radius:var(--r);padding:18px}
+.cifra b{display:block;font:800 2.3rem/1 var(--tit);color:var(--verde)}
+.cifra span{font-size:.88rem;color:var(--tinta2)}
+
+/* ——— Pasos ——— */
+.pasos{counter-reset:p;list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.pasos li{counter-increment:p;background:var(--card);border:1.5px solid var(--linea);border-radius:var(--r);padding:22px 20px;position:relative;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pasos li:hover{transform:translateY(-4px);border-color:var(--verde);box-shadow:5px 5px 0 var(--naranja)}
+.pasos li::before{content:counter(p);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--verde);color:var(--naranja);font:800 1.25rem/1 var(--tit);margin-bottom:12px}
+.pasos p{color:var(--tinta2);margin-top:6px;font-size:.96rem}
+
+/* ——— Paquetes ——— */
+.planes{display:grid;gap:16px;margin-top:30px}
+.plan{position:relative;background:var(--card);border:1.5px solid var(--linea);border-radius:22px;padding:24px 20px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s,transform .3s}
+.plan:hover{border-color:var(--verde);transform:translateY(-4px);box-shadow:6px 6px 0 var(--naranja)}
+.plan.dest{border-color:var(--verde);box-shadow:6px 6px 0 var(--naranja)}
+.plan .badge{position:absolute;top:-13px;left:20px;background:var(--verde);color:var(--naranja);font-size:.72rem;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.06em}
+.plan .hasta{font-size:.86rem;font-weight:600;color:var(--laton-osc)}
+.precio{font:800 2.7rem/1 var(--tit);color:var(--verde);margin:8px 0 2px}
+.precio small{font:500 .9rem/1 var(--txt);color:var(--tinta2)}
+.plan ul{list-style:none;margin:12px 0 18px;padding:0;display:grid;gap:8px;font-size:.95rem}
+.plan li{padding-left:26px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:50%;background:var(--naranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 8.3l2.4 2.4 5-5.2' fill='none' stroke='%230F3B2E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px}
+.plan .btn{margin-top:auto}
+.nota{background:var(--card);border:1.5px solid var(--linea);border-left:5px solid var(--laton);padding:16px 18px;border-radius:14px;margin-top:20px;font-size:.94rem;display:grid;gap:6px}
+.promo{margin-top:20px;background:var(--verde);color:var(--marfil);border-radius:22px;padding:22px 20px;border:1.5px solid var(--laton);display:grid;gap:10px}
+.promo h3{color:var(--naranja)}
+.promo ul{margin:0;padding-left:18px;font-size:.93rem;color:#D5E0DA}
+.promo .pp{display:flex;flex-wrap:wrap;gap:8px}
+.promo .pp span{background:rgba(244,237,225,.08);border:1px solid rgba(176,141,87,.6);padding:7px 12px;border-radius:999px;font-weight:600;font-size:.9rem}
+.promo .pp b{color:var(--naranja)}
+
+/* ——— Cotizador ——— */
+.calc{margin-top:30px;background:var(--card);border:1.5px solid var(--verde);border-radius:24px;overflow:hidden;box-shadow:7px 7px 0 var(--naranja);scroll-margin-top:calc(var(--hd) + 12px)}
+.calc-form{padding:22px 18px;display:grid;gap:22px}
+.campo{border:0;margin:0;padding:0;min-width:0}
+.campo>legend,.campo>label.lg{font-weight:700;font-size:.95rem;padding:0;margin-bottom:10px;display:block;color:var(--verde)}
+.campo small{color:var(--tinta2);font-size:.84rem;display:block;margin-top:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{position:relative}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.op span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--linea);background:var(--crema);font-weight:600;font-size:.9rem;transition:background .2s,border-color .2s,color .2s,transform .15s}
+.op input:hover+span{border-color:var(--verde)}
+.op input:checked+span{background:var(--verde);border-color:var(--verde);color:var(--marfil)}
+.op input:focus-visible+span{outline:3px solid var(--verde);outline-offset:2px;box-shadow:0 0 0 2px var(--naranja)}
+.op input:disabled+span{opacity:.45;text-decoration:line-through}
+.op span em{font-style:normal;font-weight:500;opacity:.8;margin-left:6px}
+.rango{display:flex;align-items:center;gap:14px}
+.rango output{flex:none;min-width:74px;text-align:center;font:800 1.6rem/1 var(--tit);color:var(--verde);background:var(--arena);border-radius:12px;padding:10px 8px}
+input[type=range]{flex:1;min-width:0;height:44px;background:transparent;-webkit-appearance:none;appearance:none;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:6px;background:linear-gradient(90deg,var(--naranja) var(--p,25%),var(--linea) var(--p,25%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:6px;background:var(--linea)}
+input[type=range]::-moz-range-progress{height:8px;border-radius:6px;background:var(--naranja)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--verde);border:3px solid var(--naranja);margin-top:-10px;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--verde);border:3px solid var(--naranja)}
+.paso-h{display:inline-flex;align-items:center;border:1.5px solid var(--linea);border-radius:14px;overflow:hidden;background:var(--crema)}
+.paso-h button{width:48px;height:48px;border:0;background:transparent;font-size:1.4rem;font-weight:700;color:var(--verde)}
+.paso-h button:hover{background:var(--arena)}
+.paso-h output{min-width:86px;text-align:center;font-weight:700}
+.fila2{display:grid;gap:22px}
+.inp{width:100%;min-height:48px;padding:0 12px;border-radius:12px;border:1.5px solid var(--linea);background:var(--crema);font-weight:600}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--verde);flex:none;margin:1px 0 0}
+.calc-res{background:var(--verde);color:var(--marfil);padding:24px 18px;display:flex;flex-direction:column;gap:14px}
+.calc-res h3{color:var(--marfil)}
+.rec{background:rgba(242,165,65,.14);border:1px solid var(--naranja);border-radius:12px;padding:10px 12px;font-size:.88rem;color:var(--naranja2);font-weight:600}
+.lineas{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.94rem}
+.lineas li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(244,237,225,.22);padding-bottom:9px;animation:entra .35s both}
+.lineas li span:last-child{font-weight:700;white-space:nowrap}
+.lineas li.inf span:last-child{font-weight:500;color:var(--naranja2);white-space:normal;text-align:right}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.total span{font-weight:600}
+.total b{font:800 2.8rem/1 var(--tit);color:var(--naranja)}
+.total b.pum{animation:pum .35s}
+@keyframes pum{40%{transform:scale(1.08)}}
+.pago{font-size:.88rem;color:#D5E0DA;display:grid;gap:4px}
+.pago b{color:var(--marfil)}
+.calc-res .btn{width:100%}
+.calc-res .fine{font-size:.78rem;color:#B9C8C1}
+
+/* ——— Galería ——— */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.filtros button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(244,237,225,.4);background:transparent;color:var(--marfil);font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.filtros button[aria-pressed=true]{background:var(--naranja);border-color:var(--naranja);color:#1b1b1b}
+.aviso-alc{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 14px;border-radius:999px;border:1px solid rgba(244,237,225,.35);color:var(--marfil)}
+.gal{columns:2;column-gap:12px;margin-top:22px}
+.tile{position:relative;display:block;width:100%;padding:0;margin:0 0 12px;border:0;border-radius:16px;overflow:hidden;background:#0b241c;break-inside:avoid;cursor:zoom-in;color:#fff;text-align:left}
+.tile img,.tile video{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img,.tile:hover video,.tile:focus-visible img,.tile:focus-visible video{transform:scale(1.05)}
+.tile .et{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:.82rem;font-weight:600}
+.tile .tipo{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.6);padding:5px 10px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.04em}
+.tile .tipo svg{width:10px;height:10px}
+.tile.sal{animation:sal .4s both}
+@keyframes sal{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+dialog.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;color:#fff}
+dialog.lb::backdrop{background:rgba(5,20,15,.94)}
+.lb-in{width:100%;height:100%;display:grid;grid-template-rows:auto 1fr auto;padding:12px}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb-top span{font-weight:600;font-size:.9rem}
+.lb-b{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(0,0,0,.4);color:#fff;display:grid;place-items:center;flex:none}
+.lb-b:hover{background:var(--naranja);color:#1b1b1b;border-color:var(--naranja)}
+.lb-b svg{width:20px;height:20px}
+.lb-med{min-height:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 0}
+.lb-med figure{margin:0;min-width:0;height:100%;display:flex;align-items:center;justify-content:center;flex:1}
+.lb-med img,.lb-med video{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:14px;object-fit:contain}
+.lb-pie{text-align:center;display:grid;gap:4px;padding-bottom:6px}
+
+/* ——— Carta ——— */
+.carta{display:grid;gap:26px;margin-top:8px}
+.tabs{display:inline-flex;background:var(--card);border:1.5px solid var(--verde);border-radius:14px;padding:4px;margin-top:24px}
+.tabs button{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:transparent;font-weight:700;color:var(--verde)}
+.tabs button[aria-selected=true]{background:var(--verde);color:var(--marfil)}
+.coct{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.coct button{min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linea);background:var(--card);font-weight:600;font-size:.93rem;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.coct button::before{content:"+";font-weight:700;color:var(--laton-osc)}
+.coct button:hover{border-color:var(--verde);transform:translateY(-2px)}
+.coct button[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:var(--marfil)}
+.coct button[aria-pressed=true]::before{content:"✓";color:var(--naranja)}
+.mi-carta{background:var(--card);border:1.5px solid var(--verde);border-radius:22px;padding:20px;box-shadow:6px 6px 0 var(--naranja);display:grid;gap:12px;align-content:start}
+.mi-carta ol{margin:0;padding-left:20px;font-weight:600;display:grid;gap:4px}
+.mi-carta .vacio{color:var(--tinta2);font-size:.93rem}
+.medidor{height:8px;border-radius:6px;background:var(--linea);overflow:hidden}
+.medidor i{display:block;height:100%;width:0;background:var(--naranja);border-radius:6px;transition:width .4s}
+.foto-m{border-radius:22px;overflow:hidden;border:1.5px solid var(--verde);box-shadow:6px 6px 0 var(--naranja);margin:0;position:relative}
+.foto-m img{width:100%;height:auto}
+.foto-m figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-size:.8rem;font-weight:600}
+
+/* ——— Eventos y cobertura ——— */
+.eventos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.evento{background:var(--verde2);border:1px solid rgba(176,141,87,.45);border-radius:18px;padding:18px 16px;transition:transform .3s,border-color .3s,background .3s}
+.evento:hover{transform:translateY(-4px);border-color:var(--naranja);background:#1c5b4a}
+.evento svg{width:30px;height:30px;color:var(--naranja);margin-bottom:10px}
+.evento h3{font-size:1.08rem;margin-bottom:4px}
+.evento p{font-size:.88rem;color:#D5E0DA}
+.dos{display:grid;gap:30px;align-items:center}
+.zonas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.zonas li{background:var(--card);border:1.5px solid var(--linea);border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:600}
+.zonas li.base{background:var(--verde);color:var(--marfil);border-color:var(--verde)}
+.ficha{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.ficha li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1.5px solid var(--linea);border-radius:14px;padding:12px 14px;font-size:.94rem}
+.ficha b{color:var(--verde)}
+.ficha svg{width:22px;height:22px;flex:none;color:var(--laton-osc);margin-top:2px}
+
+/* ——— Preguntas ——— */
+.faq{margin-top:26px;display:grid;gap:10px;max-width:860px}
+.faq details{background:var(--card);border:1.5px solid var(--linea);border-radius:16px;padding:0 18px;transition:border-color .25s,box-shadow .25s}
+.faq details[open]{border-color:var(--verde);box-shadow:5px 5px 0 var(--naranja)}
+.faq summary{cursor:pointer;font-weight:700;padding:17px 34px 17px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:2px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--laton-osc);border-bottom:2.5px solid var(--laton-osc);transform:translateY(-70%) rotate(45deg);transition:transform .3s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .resp{overflow:hidden}
+.faq .resp p{padding:0 0 18px;color:var(--tinta2)}
+
+/* ——— Cierre y pie ——— */
+.final{text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,var(--verde2),var(--verde) 65%)}
+.final .lede{margin-inline:auto}
+.final .hero-cta{max-width:420px;margin-inline:auto}
+footer{background:var(--verde-osc);color:#C9D6CF;padding:40px 0 110px;font-size:.92rem}
+footer .cols{display:grid;gap:26px}
+footer img{height:54px;width:auto;border-radius:6px}
+footer h3{font:700 .8rem/1 var(--txt);letter-spacing:.1em;text-transform:uppercase;color:var(--naranja2);margin-bottom:12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:var(--marfil);text-underline-offset:3px}
+footer .ley{margin-top:28px;padding-top:18px;border-top:1px solid rgba(244,237,225,.15);display:grid;gap:6px}
+footer .ley strong{color:var(--marfil)}
+
+/* ——— Flotantes ——— */
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:32px;height:32px}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:onda 2.4s ease-out infinite}
+@keyframes onda{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+.cta-m{position:fixed;left:16px;right:88px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:44;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.cta-m.ver{transform:none}
+.cta-m .btn{width:100%;border:1.5px solid var(--verde);box-shadow:0 10px 26px rgba(0,0,0,.3)}
 
-@media (min-width:760px){
-  body{font-size:18px}
-  .nav nav{display:flex}
-  .hero{padding:48px 0 80px}
-  .hero h1{font-size:2.9rem}
-  .hero .grid{grid-template-columns:1.2fr 1fr}
-  .cards{grid-template-columns:repeat(3,1fr)}
+/* ——— Aparición al hacer scroll ——— */
+.js .rev{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rev.in{opacity:1;transform:none}
+
+@media (min-width:560px){
+  .hero-cta{grid-template-columns:auto auto;justify-content:start}
+  .final .hero-cta{grid-template-columns:1fr 1fr;max-width:520px}
+  .gal{columns:3}
+  .cifras{grid-template-columns:repeat(4,1fr)}
+  .eventos{grid-template-columns:repeat(3,1fr)}
+  .fila2{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{font-size:17px}
+  section{padding:92px 0}
+  .nav{display:flex}
+  .menu-btn,.menu{display:none!important}
+  .cta-m{display:none}
+  .hero{padding:70px 0 90px}
+  .hero .wrap{grid-template-columns:1.25fr .9fr;gap:40px}
+  .vid-card{width:340px}
   .pasos{grid-template-columns:repeat(3,1fr)}
-  .eventos{grid-template-columns:repeat(5,1fr)}
-  section{padding:80px 0}
-  h2{font-size:2.2rem}
-  .dos{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .planes{grid-template-columns:repeat(3,1fr);gap:20px}
+  .calc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+  .calc-form{padding:30px}
+  .calc-res{padding:30px}
+  .calc-res-in{position:sticky;top:calc(var(--hd) + 20px);display:flex;flex-direction:column;gap:14px}
+  .gal{columns:4;column-gap:14px}
+  .tile{margin-bottom:14px}
+  .carta{grid-template-columns:1.4fr 1fr;gap:40px}
+  .dos{grid-template-columns:1fr 1fr;gap:56px}
+  .eventos{grid-template-columns:repeat(6,1fr)}
+  footer{padding-bottom:50px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+  .lb-in{padding:20px 28px}
+}
+@media (max-width:899px){
+  .hd .btn{display:none}
+  .menu-btn{margin-left:auto}
+  .lb-med .lb-b{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+  .lb-med{position:relative}
+  .lb-med .ant{left:4px}.lb-med .sig{right:4px}
+}
+@media (max-width:380px){
+  .sello{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rev{opacity:1;transform:none}
+  .js .rev .res::before{transform:scaleX(1)}
+  .cinta-in{flex-wrap:wrap;width:auto;justify-content:center;row-gap:10px}
+  .cinta-in span[aria-hidden]{display:none}
+  .vid-card{transform:none}
 }
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add("js")</script>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
 
-<header>
-  <div class="nav">
-    <a class="logo" href="#inicio" aria-label="MR BAR inicio"><img src="logo-mrbar.webp" alt="MR BAR · Barras móviles" width="150" height="77"></a>
-    <nav aria-label="Principal">
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="MR BAR, ir al inicio"><img src="media/logo-mrbar.webp" alt="MR BAR · Barras móviles" width="300" height="154"></a>
+    <nav class="nav" aria-label="Principal">
       <a href="#paquetes">Paquetes</a>
-      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#cotizador">Cotizador</a>
+      <a href="#galeria">Galería</a>
+      <a href="#carta">Carta</a>
       <a href="#eventos">Eventos</a>
-      <a href="#cobertura">Cobertura</a>
       <a href="#faq">Preguntas</a>
     </nav>
+    <a class="btn btn-p" href="#cotizador">Cotiza tu evento</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
   </div>
 </header>
+<nav class="menu" id="menu" aria-label="Menú móvil" hidden>
+  <a href="#paquetes">Paquetes y precios</a>
+  <a href="#cotizador">Cotizador</a>
+  <a href="#galeria">Galería</a>
+  <a href="#carta">Carta de cócteles</a>
+  <a href="#eventos">Eventos y cobertura</a>
+  <a href="#faq">Preguntas frecuentes</a>
+</nav>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="inicio">
-  <div class="wrap grid">
-    <div>
-      <span class="eyebrow">Coctelería a donde vayas</span>
-      <h1>Barra móvil en Ica con bartender para tu evento</h1>
-      <p class="lead">Llevamos la barra, el bartender y los cócteles a tu cumpleaños, quinceañero, boda o evento de empresa. Tú disfrutas con tus invitados; nosotros nos encargamos de los tragos.</p>
-      <a class="btn" href="https://wa.me/message/RHALDDLZT7MZG1" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
-        Cotiza por WhatsApp
-      </a>
-      <ul>
-        <li>Paquetes de 5 horas desde S/450</li>
-        <li>3 barras móviles propias con letras luminosas BAR</li>
-        <li>Separas tu fecha con S/ 50 por Yape</li>
+<main id="contenido">
+
+<!-- ═════ INICIO ═════ -->
+<section class="hero oscuro" id="inicio">
+  <div class="wrap">
+    <div class="rev in">
+      <span class="kicker">Coctelería a donde vayas · Ica</span>
+      <h1>Barra móvil con bartender para tu <span class="res">evento</span> en Ica</h1>
+      <p class="lede">Llevamos la barra, el bartender y los cócteles a tu cumpleaños, quinceañero, boda o evento de empresa. Tú disfrutas con tus invitados; nosotros nos encargamos de los tragos.</p>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="#cotizador">Cotiza tu evento en 1 minuto</a>
+        <a class="btn btn-s" data-wa="general" href="https://wa.me/51961655162?text=Hola%20MR%20BAR%2C%20quiero%20informaci%C3%B3n%20de%20la%20barra%20m%C3%B3vil%20para%20mi%20evento%20en%20Ica." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          WhatsApp 961 655 162
+        </a>
+      </div>
+      <ul class="chips" aria-label="Datos clave">
+        <li>Paquetes de 5 horas desde S/ 450</li>
+        <li>3 barras móviles propias</li>
+        <li>Separas tu barra con S/ 50</li>
+        <li>Solo en Ica</li>
       </ul>
     </div>
-    <figure class="imgref"><img src="barra-mrbar.webp" alt="Barra móvil MR BAR con cócteles listos para tu evento en Ica" width="900" height="1125" fetchpriority="high"><figcaption>Imagen referencial de nuestra barra</figcaption></figure>
-  </div>
-</section>
-
-<!-- PAQUETES -->
-<section id="paquetes">
-  <div class="wrap">
-    <span class="eyebrow">Precios claros</span>
-    <h2>Paquetes de barra libre en Ica</h2>
-    <p class="sub">Precios de «solo servicio» por 5 horas en el Cercado de Ica. Tú pones los insumos o te los conseguimos nosotros.</p>
-    <div class="cards">
-      <article class="card">
-        <h3>Básico</h3>
-        <div class="precio">S/450 <small>/ 5 horas</small></div>
-        <ul>
-          <li>Hasta 120 invitados</li>
-          <li>1 barra móvil</li>
-          <li>Bartender fundador</li>
-          <li>3 a 4 cócteles</li>
-          <li>Letras luminosas BAR</li>
-        </ul>
-      </article>
-      <article class="card dest">
-        <span class="badge">EL MÁS PEDIDO</span>
-        <h3>Estándar</h3>
-        <div class="precio">S/550 <small>/ 5 horas</small></div>
-        <ul>
-          <li>Hasta 250 invitados</li>
-          <li>Barra móvil + ambientación básica</li>
-          <li>4 a 5 cócteles</li>
-          <li>Letras luminosas BAR</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>Premium</h3>
-        <div class="precio">S/720 <small>/ 5 horas</small></div>
-        <ul>
-          <li>Hasta 400 invitados</li>
-          <li>Doble barra + bartender de apoyo</li>
-          <li>Carta personalizada de hasta 8 cócteles</li>
-          <li>Letras luminosas BAR</li>
-        </ul>
-      </article>
-    </div>
-    <div class="nota">
-      <p><strong>Hora extra:</strong> S/100.</p>
-      <p><strong>Servicio completo (con insumos):</strong> compramos todo y lo cobramos a precio de boleta, más un cargo de S/50 (Básico), S/70 (Estándar) o S/100 (Premium).</p>
-      <p><strong>Reserva:</strong> S/ 50 de adelanto por Yape.</p>
-    </div>
-    <p style="margin-top:24px"><a class="btn" href="https://wa.me/message/RHALDDLZT7MZG1" target="_blank" rel="noopener">Pregunta por tu fecha</a></p>
-  </div>
-</section>
-
-<!-- CÓMO FUNCIONA -->
-<section id="como-funciona" style="background:#efe6d6">
-  <div class="wrap">
-    <span class="eyebrow">Fácil y rápido</span>
-    <h2>Cómo contratar tu bartender en 3 pasos</h2>
-    <p class="sub">Sin vueltas: todo se coordina por WhatsApp.</p>
-    <div class="pasos">
-      <div class="paso"><h3>Escríbenos</h3><p>Cuéntanos la fecha, el lugar, cuántos invitados y qué tipo de evento es. Te confirmamos disponibilidad al toque.</p></div>
-      <div class="paso"><h3>Separa tu fecha</h3><p>Elige tu paquete y reserva con S/ 50 de adelanto por Yape. Armamos juntos la carta de cócteles.</p></div>
-      <div class="paso"><h3>Disfruta tu evento</h3><p>Llegamos antes, armamos la barra y servimos durante 5 horas. Tú solo te preocupas de pasarla bien.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- EVENTOS -->
-<section id="eventos" class="oscuro">
-  <div class="wrap">
-    <span class="eyebrow">Para cada celebración</span>
-    <h2>Eventos que atendemos</h2>
-    <p class="sub">Bartender para fiestas en casa, locales, campestres y bodegas de Ica.</p>
-    <div class="eventos">
-      <div class="evento"><h3>Cumpleaños</h3><p>Dale un toque distinto a tu fiesta con barra de cócteles.</p></div>
-      <div class="evento"><h3>Quinceañeros</h3><p>Barra con letras luminosas y cócteles con y sin alcohol para todos.</p></div>
-      <div class="evento"><h3>Bodas</h3><p>Barra libre para matrimonio, con carta personalizada en el Premium.</p></div>
-      <div class="evento"><h3>Corporativos</h3><p>Aniversarios de empresa, lanzamientos y cierres de año.</p></div>
-      <div class="evento"><h3>Aniversarios</h3><p>Celebraciones íntimas o grandes, a tu medida.</p></div>
-    </div>
-    <!-- Reemplazar por fotos reales de eventos de MR BAR cuando existan (16:9, WebP < 100 KB, loading="lazy"). -->
-    <figure class="imgref" style="margin-top:24px"><img src="evento-empresa.webp" alt="Barra móvil MR BAR con carta de cócteles en una fiesta de empresa (imagen referencial)" width="1200" height="675" loading="lazy"><figcaption>Imagen referencial (recreación IA)</figcaption></figure>
-  </div>
-</section>
-
-<!-- COBERTURA -->
-<section id="cobertura">
-  <div class="wrap dos">
-    <div>
-      <span class="eyebrow">Zona de cobertura</span>
-      <h2>Barra móvil en todo Ica</h2>
-      <p>Atendemos en el <strong>Cercado de Ica</strong> y sus distritos. Por ahora trabajamos solo dentro de Ica.</p>
-      <div class="zonas">
-        <span class="base">Cercado de Ica</span>
-        <span>La Tinguiña</span><span>Parcona</span><span>Subtanjalla</span><span>Los Aquijes</span>
-        <span>Pueblo Nuevo</span><span>Salas – Guadalupe</span><span>Huacachina</span><span>Santiago</span>
+    <div class="hero-vis rev in" style="--d:.15s">
+      <span class="sello a" aria-hidden="true">Cócteles al momento</span>
+      <span class="sello b" aria-hidden="true">Frente a tus invitados</span>
+      <div class="vid-card">
+        <video id="heroVid" muted loop playsinline preload="none" poster="media/poster-shaker-720.webp" width="720" height="1280" aria-label="Video sin sonido: el bartender de MR BAR agita la coctelera, mide el pisco y sirve un cóctel en la barra móvil">
+          <source src="media/hero.mp4" type="video/mp4">
+        </video>
+        <button class="vid-ctl" id="heroCtl" aria-label="Reproducir video" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div class="cap"><b>Preparado al momento</b><span class="legal-alc">Tomar bebidas alcohólicas en exceso es dañino</span></div>
       </div>
     </div>
-    <figure class="imgref" style="margin-top:24px"><img src="evento-boda.webp" alt="Barra móvil MR BAR con letras luminosas BAR en una boda al aire libre (imagen referencial)" width="900" height="1125" loading="lazy"><figcaption>Imagen referencial (recreación IA)</figcaption></figure>
   </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" style="background:#efe6d6">
+<div class="cinta" aria-label="Eventos que atendemos">
+  <div class="cinta-in">
+    <span>Cumpleaños</span><span>Quinceañeros</span><span>Bodas</span><span>Eventos corporativos</span><span>Aniversarios</span><span>Reuniones familiares</span><span>Fiestas de 18 años</span>
+    <span aria-hidden="true">Cumpleaños</span><span aria-hidden="true">Quinceañeros</span><span aria-hidden="true">Bodas</span><span aria-hidden="true">Eventos corporativos</span><span aria-hidden="true">Aniversarios</span><span aria-hidden="true">Reuniones familiares</span><span aria-hidden="true">Fiestas de 18 años</span>
+  </div>
+</div>
+
+<!-- ═════ CÓMO FUNCIONA ═════ -->
+<section id="como-funciona">
   <div class="wrap">
-    <span class="eyebrow">Resolvemos tus dudas</span>
-    <h2>Preguntas frecuentes</h2>
-    <p class="sub">¿Tienes otra pregunta? Escríbenos por WhatsApp.</p>
-    <details><summary>¿Cuánto cuesta alquilar una barra móvil con bartender en Ica?</summary><p>Nuestros paquetes de solo servicio por 5 horas en el Cercado de Ica cuestan S/450 (Básico, hasta 120 invitados), S/550 (Estándar, hasta 250) y S/720 (Premium, hasta 400). Cada hora extra cuesta S/100.</p></details>
-    <details><summary>¿Qué significa «solo servicio»? ¿Ustedes llevan los tragos?</summary><p>Solo servicio incluye la barra, el bartender, la preparación de cócteles y los elementos del paquete; tú pones los insumos. Si prefieres, ofrecemos servicio completo: compramos los insumos y los cobramos a precio de boleta, más un cargo de S/50, S/70 o S/100 según el paquete.</p></details>
-    <details><summary>¿Cómo reservo la fecha?</summary><p>Escríbenos por WhatsApp al 961 655 162, te confirmamos disponibilidad y separas tu fecha con S/ 50 de adelanto por Yape. El saldo se paga el día del evento.</p></details>
-    <details><summary>¿Atienden eventos fuera de Ica?</summary><p>Por ahora atendemos solo en Ica: Cercado y distritos como La Tinguiña, Parcona, Subtanjalla, Los Aquijes, Pueblo Nuevo, Salas, Santiago y Huacachina. Escríbenos por WhatsApp para confirmar tu zona.</p></details>
-    <details><summary>¿Cuántos cócteles diferentes puedo ofrecer?</summary><p>De 3 a 4 cócteles en el paquete Básico, de 4 a 5 en el Estándar y una carta personalizada de hasta 8 cócteles en el Premium.</p></details>
-    <details><summary>¿Qué tipo de eventos atienden?</summary><p>Cumpleaños, quinceañeros, bodas, eventos corporativos y aniversarios, en casas, locales, campestres o bodegas.</p></details>
-    <details><summary>¿Puedo extender el servicio si la fiesta se alarga?</summary><p>Sí, cada hora adicional cuesta S/100, sujeto a coordinación el mismo día.</p></details>
+    <div class="rev">
+      <span class="kicker">Fácil y rápido</span>
+      <h2>Tu bartender en <span class="res">3 pasos</span></h2>
+      <p class="lede">Sin vueltas: todo se coordina por WhatsApp.</p>
+    </div>
+    <ol class="pasos">
+      <li class="rev"><h3>Escríbenos</h3><p>Cuéntanos la fecha, el lugar, cuántos invitados y qué tipo de evento es. Te confirmamos la disponibilidad.</p></li>
+      <li class="rev" style="--d:.1s"><h3>Separa tu barra</h3><p>Elige tu paquete y reserva con S/ 50 de adelanto por Yape o Plin. Armamos juntos la carta de cócteles.</p></li>
+      <li class="rev" style="--d:.2s"><h3>Disfruta tu evento</h3><p>Llegamos antes, armamos la barra y servimos durante las horas contratadas. Al terminar, la desmontamos y nos la llevamos.</p></li>
+    </ol>
+    <div class="cifras" aria-label="MR BAR en datos">
+      <div class="cifra rev"><b data-cuenta="3">3</b><span>barras móviles propias</span></div>
+      <div class="cifra rev" style="--d:.08s"><b data-cuenta="5">5</b><span>horas de servicio base</span></div>
+      <div class="cifra rev" style="--d:.16s"><b data-cuenta="16">16</b><span>cócteles en la carta</span></div>
+      <div class="cifra rev" style="--d:.24s"><b data-cuenta="400">400</b><span>invitados como máximo (Premium)</span></div>
+    </div>
   </div>
 </section>
 
-<!-- CTA FINAL -->
-<section class="final">
+<!-- ═════ PAQUETES ═════ -->
+<section id="paquetes" class="arena">
   <div class="wrap">
-    <h2>¿Ya tienes fecha para tu evento?</h2>
-    <p>Escríbenos y te ayudamos a elegir el paquete ideal según tus invitados. Las fechas se separan por orden de reserva.</p>
-    <a class="btn" href="https://wa.me/message/RHALDDLZT7MZG1" target="_blank" rel="noopener">Escríbenos al 961 655 162</a>
+    <div class="rev">
+      <span class="kicker">Precios claros</span>
+      <h2>Paquetes de barra móvil en <span class="res">Ica</span></h2>
+      <p class="lede">Precios de «solo servicio» por 5 horas en el Cercado de Ica. Tú pones los insumos o, si prefieres, los compramos nosotros.</p>
+    </div>
+    <div class="planes">
+      <article class="plan rev">
+        <h3>Básico</h3>
+        <span class="hasta">Hasta 120 invitados</span>
+        <div class="precio">S/ 450 <small>/ 5 horas</small></div>
+        <ul>
+          <li>1 barra móvil</li>
+          <li>Bartender principal (fundador)</li>
+          <li>Carta de 3 a 4 cócteles</li>
+          <li>Barra + letras luminosas BAR</li>
+          <li>Licuadora, montaje y desmontaje</li>
+        </ul>
+        <a class="btn btn-s" href="#cotizador" data-elige="basico">Cotizar Básico</a>
+      </article>
+      <article class="plan dest rev" style="--d:.1s">
+        <span class="badge">EL MÁS PEDIDO</span>
+        <h3>Estándar</h3>
+        <span class="hasta">Hasta 250 invitados</span>
+        <div class="precio">S/ 550 <small>/ 5 horas</small></div>
+        <ul>
+          <li>1 barra móvil</li>
+          <li>Bartender principal</li>
+          <li>Carta de 4 a 5 cócteles</li>
+          <li>Barra + letras BAR + ambientación básica</li>
+          <li>Licuadora, montaje y desmontaje</li>
+        </ul>
+        <a class="btn btn-p" href="#cotizador" data-elige="estandar">Cotizar Estándar</a>
+      </article>
+      <article class="plan rev" style="--d:.2s">
+        <h3>Premium</h3>
+        <span class="hasta">Hasta 400 invitados</span>
+        <div class="precio">S/ 720 <small>/ 5 horas</small></div>
+        <ul>
+          <li>Doble barra + ambientación</li>
+          <li>Bartender principal + 1 persona de apoyo</li>
+          <li>Carta personalizada, hasta 8 cócteles</li>
+          <li>Lista de insumos con asesoría</li>
+          <li>Licuadora, montaje y desmontaje</li>
+        </ul>
+        <a class="btn btn-s" href="#cotizador" data-elige="premium">Cotizar Premium</a>
+      </article>
+    </div>
+    <div class="nota rev">
+      <p><strong>Hora adicional:</strong> S/ 100 por hora.</p>
+      <p><strong>Vasos (opcional):</strong> S/ 40 por cada 100 vasos. También puedes usar los tuyos.</p>
+      <p><strong>Servicio completo (con insumos):</strong> compramos todo y lo cobramos a precio de boleta, más un cargo de compra y movilidad de S/ 50 (Básico), S/ 70 (Estándar) o S/ 100 (Premium).</p>
+      <p><strong>Reserva:</strong> S/ 50 de adelanto por Yape o Plin. El saldo se paga el día del evento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ COTIZADOR ═════ -->
+<section id="cotizador">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kicker">Cotizador en línea</span>
+      <h2>Calcula tu barra <span class="res">ahora</span></h2>
+      <p class="lede">Mueve los controles y mira el precio al instante. Al final, envíanos el resumen por WhatsApp y te confirmamos la disponibilidad.</p>
+    </div>
+    <div class="calc rev" id="calc">
+      <form class="calc-form" id="fCalc" onsubmit="return false" aria-label="Cotizador de barra móvil">
+        <fieldset class="campo">
+          <legend>1. ¿Qué celebras?</legend>
+          <div class="ops" id="opsEvento">
+            <label class="op"><input type="radio" name="evento" value="Cumpleaños" checked><span>Cumpleaños</span></label>
+            <label class="op"><input type="radio" name="evento" value="Quinceañero"><span>Quinceañero</span></label>
+            <label class="op"><input type="radio" name="evento" value="Boda"><span>Boda</span></label>
+            <label class="op"><input type="radio" name="evento" value="Evento corporativo"><span>Corporativo</span></label>
+            <label class="op"><input type="radio" name="evento" value="Aniversario"><span>Aniversario</span></label>
+            <label class="op"><input type="radio" name="evento" value="Reunión familiar"><span>Reunión familiar</span></label>
+            <label class="op"><input type="radio" name="evento" value="Otro evento"><span>Otro</span></label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label class="lg" for="inv">2. ¿Cuántos invitados?</label>
+          <div class="rango">
+            <input type="range" id="inv" min="20" max="400" step="10" value="100" aria-describedby="invAyuda">
+            <output id="invOut" for="inv">100</output>
+          </div>
+          <small id="invAyuda">Atendemos hasta 400 invitados con el paquete Premium.</small>
+        </div>
+
+        <fieldset class="campo">
+          <legend>3. Paquete</legend>
+          <div class="ops" id="opsPaq">
+            <label class="op"><input type="radio" name="paq" value="basico" checked><span>Básico <em>S/ 450</em></span></label>
+            <label class="op"><input type="radio" name="paq" value="estandar"><span>Estándar <em>S/ 550</em></span></label>
+            <label class="op"><input type="radio" name="paq" value="premium"><span>Premium <em>S/ 720</em></span></label>
+          </div>
+          <small id="paqAyuda" aria-live="polite"></small>
+        </fieldset>
+
+        <div class="fila2">
+          <div class="campo">
+            <span class="lg" id="hLbl" style="font-weight:700;font-size:.95rem;margin-bottom:10px;display:block;color:var(--verde)">4. Horas de servicio</span>
+            <div class="paso-h" role="group" aria-labelledby="hLbl">
+              <button type="button" id="hMenos" aria-label="Quitar una hora">−</button>
+              <output id="hOut" aria-live="polite">5 horas</output>
+              <button type="button" id="hMas" aria-label="Agregar una hora">+</button>
+            </div>
+            <small>5 horas incluidas. Cada hora adicional: S/ 100.</small>
+          </div>
+          <fieldset class="campo">
+            <legend>5. Insumos</legend>
+            <div class="ops">
+              <label class="op"><input type="radio" name="mod" value="solo" checked><span>Yo los pongo</span></label>
+              <label class="op"><input type="radio" name="mod" value="completo"><span>Cómprenlos ustedes</span></label>
+            </div>
+            <small id="modAyuda">Te enviamos la lista de insumos calculada cuando separas tu barra.</small>
+          </fieldset>
+        </div>
+
+        <fieldset class="campo">
+          <legend>6. Adicionales</legend>
+          <div style="display:grid;gap:12px">
+            <label class="chk"><input type="checkbox" id="vasos"><span><b>Vasos de MR BAR</b> · S/ 40 por cada 100 (<span id="vasosTxt">1 paquete</span>)</span></label>
+            <label class="chk"><input type="checkbox" id="mozos"><span><b>Mozos</b> · adicional con costo extra; el precio te lo damos en la llamada</span></label>
+          </div>
+        </fieldset>
+
+        <div class="fila2">
+          <div class="campo">
+            <label class="lg" for="fecha">7. Fecha del evento <span style="font-weight:500">(opcional)</span></label>
+            <input class="inp" type="date" id="fecha">
+          </div>
+          <div class="campo">
+            <label class="lg" for="zona">8. ¿En qué zona de Ica?</label>
+            <select class="inp" id="zona">
+              <option>Cercado de Ica</option><option>La Tinguiña</option><option>Parcona</option><option>Subtanjalla</option><option>Los Aquijes</option><option>Pueblo Nuevo</option><option>Salas – Guadalupe</option><option>Santiago</option><option>Huacachina</option><option>Otra zona de Ica</option>
+            </select>
+            <small>Por ahora atendemos solo dentro de Ica.</small>
+          </div>
+        </div>
+      </form>
+
+      <aside class="calc-res" aria-label="Resumen de tu cotización">
+        <div class="calc-res-in">
+          <h3>Tu cotización</h3>
+          <p class="rec" id="rec" aria-live="polite"></p>
+          <ul class="lineas" id="lineas"></ul>
+          <div class="total"><span>Total referencial</span><b id="total" aria-live="polite">S/ 450</b></div>
+          <div class="pago">
+            <span>Separas tu barra hoy con: <b>S/ 50</b> (Yape o Plin)</span>
+            <span>Saldo el día del evento: <b id="saldo">S/ 400</b><span id="masIns"></span></span>
+          </div>
+          <a class="btn btn-p" id="waCalc" href="https://wa.me/51961655162" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Enviar cotización por WhatsApp
+          </a>
+          <p class="fine">Precios de lista de «solo servicio» para el Cercado de Ica. La cotización final y la disponibilidad se confirman por WhatsApp.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ GALERÍA ═════ -->
+<section id="galeria" class="oscuro">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kicker">Galería</span>
+      <h2>Así se ve MR BAR en <span class="res">tu evento</span></h2>
+      <p class="lede">Fotos y videos reales de nuestra barra y de nuestro bartender en acción, en Ica. Toca cualquiera para verlo en grande.</p>
+      <p class="aviso-alc legal-alc">Tomar bebidas alcohólicas en exceso es dañino</p>
+    </div>
+    <div class="filtros rev" role="group" aria-label="Filtrar galería">
+      <button type="button" data-f="todo" aria-pressed="true">Todo</button>
+      <button type="button" data-f="video" aria-pressed="false">Videos</button>
+      <button type="button" data-f="foto" aria-pressed="false">Fotos</button>
+    </div>
+    <div class="gal" id="gal">
+      <button class="tile rev" data-t="video" data-src="media/v-shaker.mp4" data-poster="media/poster-shaker-720.webp" data-cap="Cócteles agitados al momento, frente a tus invitados">
+        <video muted loop playsinline preload="none" poster="media/poster-shaker-400.webp" width="720" height="1280" tabindex="-1" aria-hidden="true"><source src="media/v-shaker.mp4" type="video/mp4"></video>
+        <span class="tipo"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M2 1v8l7-4z"/></svg>VIDEO</span>
+        <span class="et">Agitado al momento</span>
+      </button>
+      <button class="tile rev" data-t="foto" data-src="media/barra-evento-1200.webp" data-w="1200" data-h="1500" data-cap="Barra móvil MR BAR lista para el evento, con cócteles servidos">
+        <img src="media/barra-evento-480.webp" srcset="media/barra-evento-480.webp 480w, media/barra-evento-800.webp 800w" sizes="(min-width:900px) 270px, (min-width:560px) 31vw, 46vw" alt="Barra móvil MR BAR con su logo, armada sobre el césped, con dos cócteles y botellas sobre la barra" width="480" height="600" loading="lazy" decoding="async">
+        <span class="et">La barra, lista para tu evento</span>
+      </button>
+      <button class="tile rev" data-t="video" data-src="media/v-vertido.mp4" data-poster="media/poster-vertido-720.webp" data-cap="Medida exacta en cada cóctel">
+        <video muted loop playsinline preload="none" poster="media/poster-vertido-400.webp" width="720" height="1280" tabindex="-1" aria-hidden="true"><source src="media/v-vertido.mp4" type="video/mp4"></video>
+        <span class="tipo"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M2 1v8l7-4z"/></svg>VIDEO</span>
+        <span class="et">Medida exacta</span>
+      </button>
+      <button class="tile rev" data-t="foto" data-src="media/cocteles-1200.webp" data-w="1200" data-h="800" data-cap="Cócteles recién servidos sobre la barra MR BAR">
+        <img src="media/cocteles-480.webp" srcset="media/cocteles-480.webp 480w, media/cocteles-800.webp 800w" sizes="(min-width:900px) 270px, (min-width:560px) 31vw, 46vw" alt="Dos cócteles con sorbete recién servidos sobre la barra MR BAR, junto a botellas y latas" width="480" height="320" loading="lazy" decoding="async">
+        <span class="et">Recién servidos</span>
+      </button>
+      <button class="tile rev" data-t="foto" data-src="media/barra-atardecer-1080.webp" data-w="1080" data-h="1350" data-cap="La barra MR BAR al atardecer, bajo techo de caña">
+        <img src="media/barra-atardecer-480.webp" srcset="media/barra-atardecer-480.webp 480w, media/barra-atardecer-800.webp 800w" sizes="(min-width:900px) 270px, (min-width:560px) 31vw, 46vw" alt="Barra móvil MR BAR al atardecer bajo un techo de caña, con botellas y vasos listos" width="480" height="600" loading="lazy" decoding="async">
+        <span class="et">Al atardecer</span>
+      </button>
+      <button class="tile rev" data-t="video" data-src="media/v-colado.mp4" data-poster="media/poster-colado-720.webp" data-cap="Colado y servido frente a tus invitados">
+        <video muted loop playsinline preload="none" poster="media/poster-colado-720.webp" width="720" height="1280" tabindex="-1" aria-hidden="true"><source src="media/v-colado.mp4" type="video/mp4"></video>
+        <span class="tipo"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M2 1v8l7-4z"/></svg>VIDEO</span>
+        <span class="et">Servido frente a ti</span>
+      </button>
+      <button class="tile rev" data-t="foto" data-src="media/barra-jardin-800.webp" data-w="800" data-h="1000" data-cap="Barra móvil MR BAR en un evento al aire libre en Ica">
+        <img src="media/barra-jardin-480.webp" srcset="media/barra-jardin-480.webp 480w, media/barra-jardin-800.webp 800w" sizes="(min-width:900px) 270px, (min-width:560px) 31vw, 46vw" alt="Barra móvil MR BAR en un jardín, con mesas y sillas blancas al fondo" width="480" height="600" loading="lazy" decoding="async">
+        <span class="et">Eventos al aire libre</span>
+      </button>
+      <button class="tile rev" data-t="video" data-src="media/v-barra.mp4" data-poster="media/poster-barra-720.webp" data-cap="Nuestra barra móvil, armada y lista para servir">
+        <video muted loop playsinline preload="none" poster="media/poster-barra-720.webp" width="720" height="1280" tabindex="-1" aria-hidden="true"><source src="media/v-barra.mp4" type="video/mp4"></video>
+        <span class="tipo"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M2 1v8l7-4z"/></svg>VIDEO</span>
+        <span class="et">Armada y lista</span>
+      </button>
+    </div>
+    <p class="rev" style="margin-top:18px;color:#D5E0DA;font-size:.92rem">Más videos en <a href="https://www.instagram.com/mr.barside/" target="_blank" rel="noopener">Instagram @mr.barside</a> y <a href="https://www.tiktok.com/@mrbar2.0" target="_blank" rel="noopener">TikTok @mrbar2.0</a>.</p>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Visor de la galería">
+  <div class="lb-in">
+    <div class="lb-top">
+      <span id="lbN"></span>
+      <button class="lb-b" id="lbX" aria-label="Cerrar visor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="lb-med">
+      <button class="lb-b ant" id="lbA" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <figure id="lbF"></figure>
+      <button class="lb-b sig" id="lbS" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="lb-pie">
+      <span id="lbC" aria-live="polite"></span>
+      <span class="legal-alc">Tomar bebidas alcohólicas en exceso es dañino</span>
+    </div>
+  </div>
+</dialog>
+
+<!-- ═════ CARTA ═════ -->
+<section id="carta">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kicker">Carta de cócteles</span>
+      <h2>Arma la carta de <span class="res">tu barra</span></h2>
+      <p class="lede">Toca los cócteles que te provocan y los sumamos a tu cotización. Toda la carta se puede preparar también sin alcohol; a menores de edad se les sirve siempre sin alcohol.</p>
+    </div>
+    <div class="carta">
+      <div class="rev">
+        <div class="tabs" role="tablist" aria-label="Tipo de cóctel">
+          <button role="tab" id="tabCon" aria-selected="true" aria-controls="panCon">Con alcohol</button>
+          <button role="tab" id="tabSin" aria-selected="false" aria-controls="panSin" tabindex="-1">Sin alcohol</button>
+        </div>
+        <div class="coct" id="panCon" role="tabpanel" aria-labelledby="tabCon"></div>
+        <div class="coct" id="panSin" role="tabpanel" aria-labelledby="tabSin" hidden></div>
+        <p class="legal-alc" style="margin-top:18px;color:var(--tinta2)">Tomar bebidas alcohólicas en exceso es dañino.</p>
+        <p style="margin-top:14px"><a class="btn btn-s" href="https://mrbar-asistente-5lcd.onrender.com/carta" target="_blank" rel="noopener">Ver la carta digital completa</a></p>
+      </div>
+      <div class="rev" style="--d:.12s;display:grid;gap:22px;align-content:start">
+        <div class="mi-carta" aria-live="polite">
+          <h3>Tu carta</h3>
+          <p id="cartaInfo" style="font-size:.9rem;color:var(--tinta2)"></p>
+          <div class="medidor" aria-hidden="true"><i id="cartaBar"></i></div>
+          <ol id="cartaLista" hidden></ol>
+          <p class="vacio" id="cartaVacio">Aún no eliges cócteles. Si prefieres, los definimos juntos por WhatsApp.</p>
+          <a class="btn btn-p" href="#cotizador">Llevar al cotizador</a>
+        </div>
+        <figure class="foto-m">
+          <img src="media/cocteles-800.webp" srcset="media/cocteles-480.webp 480w, media/cocteles-800.webp 800w, media/cocteles-1200.webp 1200w" sizes="(min-width:900px) 440px, 92vw" alt="Cócteles servidos sobre la barra MR BAR" width="800" height="533" loading="lazy" decoding="async">
+          <figcaption>Tomar bebidas alcohólicas en exceso es dañino</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ EVENTOS ═════ -->
+<section id="eventos" class="oscuro">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kicker">Para cada celebración</span>
+      <h2>Eventos que <span class="res">atendemos</span></h2>
+      <p class="lede">Celebraciones privadas, sociales y corporativas en Ica.</p>
+    </div>
+    <div class="eventos">
+      <div class="evento rev"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 28h20M8 28V17h16v11M8 21c2.700 2 5.300-2 8 0s5.300-2 8 0M16 17v-6M16 7c-1.500-2 0-3 0-4 0 1 1.500 2 0 4z"/></svg><h3>Cumpleaños</h3><p>Fiestas privadas, quinceañeras y fiestas de 18 años.</p></div>
+      <div class="evento rev" style="--d:.06s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 27S5 20 5 12a6 6 0 0 1 11-3.300A6 6 0 0 1 27 12c0 8-11 15-11 15z"/></svg><h3>Bodas</h3><p>Barra para matrimonio, con carta personalizada en el Premium.</p></div>
+      <div class="evento rev" style="--d:.12s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="2"/><path d="M12 10V6h8v4M4 17h24"/></svg><h3>Corporativos</h3><p>Eventos empresariales y celebraciones de equipo.</p></div>
+      <div class="evento rev" style="--d:.18s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4l3.500 7.500 8 1-6 5.700 1.600 8L16 22.200 8.900 26.200l1.600-8-6-5.700 8-1z"/></svg><h3>Aniversarios</h3><p>Celebraciones especiales, íntimas o grandes.</p></div>
+      <div class="evento rev" style="--d:.24s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15L16 5l12 10M7 13v14h18V13M13 27v-8h6v8"/></svg><h3>Reuniones familiares</h3><p>Llevamos la barra a tu casa o al local que elijas.</p></div>
+      <div class="evento rev" style="--d:.3s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h20l-10 11zM16 17v9M11 26h10"/></svg><h3>Eventos sociales</h3><p>Cócteles con y sin alcohol para todos tus invitados.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ LA BARRA + COBERTURA ═════ -->
+<section id="cobertura">
+  <div class="wrap dos">
+    <figure class="foto-m rev">
+      <img src="media/barra-atardecer-800.webp" srcset="media/barra-atardecer-480.webp 480w, media/barra-atardecer-800.webp 800w, media/barra-atardecer-1080.webp 1080w" sizes="(min-width:900px) 520px, 92vw" alt="Barra móvil MR BAR armada bajo un techo de caña al atardecer" width="800" height="1000" loading="lazy" decoding="async">
+      <figcaption>Tomar bebidas alcohólicas en exceso es dañino</figcaption>
+    </figure>
+    <div>
+      <div class="rev">
+        <span class="kicker">La barra y la cobertura</span>
+        <h2>Llega armada. Solo dinos <span class="res">dónde</span>.</h2>
+        <p class="lede">El montaje y el desmontaje están a cargo de MR BAR: llegamos antes del evento, armamos la barra y, al terminar, nos la llevamos.</p>
+      </div>
+      <ul class="ficha">
+        <li class="rev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18v10H3zM7 7v4M11 7v6M15 7v4M19 7v6"/></svg><span><b>Medidas:</b> 115 cm de largo × 161 cm de alto × 65 cm de fondo. Solo necesitas reservarle un espacio.</span></li>
+        <li class="rev" style="--d:.08s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span><b>Sin instalaciones:</b> no necesitamos electricidad ni agua. Solo ten bolsas de basura a la mano.</span></li>
+        <li class="rev" style="--d:.16s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Incluye:</b> barra, bartender, letras luminosas BAR, licuadora, montaje y desmontaje.</span></li>
+      </ul>
+      <div class="rev" style="margin-top:28px">
+        <h3>Zona de cobertura: solo Ica</h3>
+        <ul class="zonas">
+          <li class="base">Cercado de Ica</li>
+          <li>La Tinguiña</li><li>Parcona</li><li>Subtanjalla</li><li>Los Aquijes</li><li>Pueblo Nuevo</li><li>Salas – Guadalupe</li><li>Huacachina</li><li>Santiago</li>
+        </ul>
+        <p style="margin-top:12px;font-size:.9rem;color:var(--tinta2)">Fuera de Ica (Chincha, Pisco, Nazca, Palpa u otras ciudades) no atendemos por ahora.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ PREGUNTAS ═════ -->
+<section id="faq" class="arena">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kicker">Resolvemos tus dudas</span>
+      <h2>Preguntas <span class="res">frecuentes</span></h2>
+      <p class="lede">¿Tienes otra pregunta? Escríbenos por WhatsApp, de lunes a domingo de 9:00 a. m. a 11:00 p. m.</p>
+    </div>
+    <div class="faq rev">
+      <details><summary>¿Cuánto cuesta alquilar una barra móvil con bartender en Ica?</summary><div class="resp"><p>Nuestros paquetes de «solo servicio» por 5 horas en el Cercado de Ica cuestan S/ 450 (Básico, hasta 120 invitados), S/ 550 (Estándar, hasta 250) y S/ 720 (Premium, hasta 400). Cada hora adicional cuesta S/ 100.</p></div></details>
+      <details><summary>¿Qué incluye el precio?</summary><div class="resp"><p>En la modalidad «solo servicio»: barra, bartender, letras luminosas BAR, licuadora, montaje, desmontaje y servicio durante las horas contratadas. No incluye licores, mixers, hielo, fruta, jarabes ni decoración.</p></div></details>
+      <details><summary>¿Y si quiero que ustedes compren todo?</summary><div class="resp"><p>Es el servicio completo: precio del paquete + insumos a precio de boleta (te entregamos las boletas) + un cargo de compra y movilidad de S/ 50 (Básico), S/ 70 (Estándar) o S/ 100 (Premium). Los insumos se pagan por adelantado con un monto aproximado y se ajustan con las boletas el día del evento. Lo que sobre es tuyo.</p></div></details>
+      <details><summary>¿Cómo sé cuánto comprar?</summary><div class="resp"><p>Cuando separas tu barra te enviamos una lista de insumos calculada según tus cócteles y tu número de invitados. Es referencial: puedes ajustarla a tu gusto.</p></div></details>
+      <details><summary>¿Cómo reservo la fecha?</summary><div class="resp"><p>Escríbenos por WhatsApp al 961 655 162, te confirmamos la disponibilidad y separas tu barra con S/ 50 de adelanto por Yape o Plin. El saldo se paga el día del evento, antes de terminar el servicio.</p></div></details>
+      <details><summary>¿Qué pasa si cancelo?</summary><div class="resp"><p>Si cancelas, se te devuelve el 30 % de lo que pagaste.</p></div></details>
+      <details><summary>¿Llevan la barra armada? ¿Qué es montaje y desmontaje?</summary><div class="resp"><p>Sí. Llegamos antes del evento, armamos la barra con sus letras luminosas y todo lo necesario, y al terminar la desarmamos y nos la llevamos. Tú no tienes que hacer nada.</p></div></details>
+      <details><summary>¿Cuánto espacio necesita la barra? ¿Necesitan electricidad o agua?</summary><div class="resp"><p>La barra armada mide 115 cm de largo × 161 cm de alto × 65 cm de fondo; el lugar debe tener un espacio reservado para ella. No necesitamos electricidad ni agua. Solo ten bolsas de basura a la mano.</p></div></details>
+      <details><summary>¿Ponen los vasos? ¿Llevan licuadora?</summary><div class="resp"><p>Los vasos son un adicional opcional: S/ 40 por cada 100 vasos (también puedes usar los tuyos). La licuadora viene incluida en la reserva, sin costo adicional.</p></div></details>
+      <details><summary>¿Cuentan con mozos?</summary><div class="resp"><p>Sí, como adicional con costo extra. El precio te lo damos en la llamada.</p></div></details>
+      <details><summary>¿Cuántos cócteles diferentes puedo ofrecer?</summary><div class="resp"><p>De 3 a 4 cócteles en el paquete Básico, de 4 a 5 en el Estándar y una carta personalizada de hasta 8 cócteles en el Premium.</p></div></details>
+      <details><summary>¿Ofrecen cócteles sin alcohol?</summary><div class="resp"><p>Sí. Toda la carta se puede preparar sin alcohol, y a menores de edad se les sirve siempre sin alcohol.</p></div></details>
+      <details><summary>¿Puedo extender el servicio si la fiesta se alarga?</summary><div class="resp"><p>Sí, cada hora adicional cuesta S/ 100. Puedes contratarla al cotizar o pedirla durante el evento; se suma al saldo.</p></div></details>
+      <details><summary>¿Pueden atender más de un evento el mismo día?</summary><div class="resp"><p>Contamos con 3 barras, sujeto a disponibilidad (el paquete Premium usa 2).</p></div></details>
+      <details><summary>¿Atienden eventos fuera de Ica?</summary><div class="resp"><p>Por ahora atendemos solo en Ica: Cercado y sus distritos, como La Tinguiña, Parcona, Subtanjalla, Los Aquijes o Salas. En Chincha, Pisco, San Clemente, Nazca o Palpa todavía no.</p></div></details>
+      <details><summary>¿Entregan comprobante?</summary><div class="resp"><p>Sí, emitimos boleta. La factura está disponible a través de nuestro contador.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ CIERRE ═════ -->
+<section class="final oscuro" id="contacto">
+  <div class="wrap rev">
+    <span class="kicker">Agenda abierta en Ica</span>
+    <h2>¿Ya tienes <span class="res">fecha</span> para tu evento?</h2>
+    <p class="lede">Escríbenos y te ayudamos a elegir el paquete ideal según tus invitados. Las fechas se separan con S/ 50, sujetas a disponibilidad.</p>
+    <div class="hero-cta">
+      <a class="btn btn-p" data-wa="general" href="https://wa.me/51961655162?text=Hola%20MR%20BAR%2C%20quiero%20informaci%C3%B3n%20de%20la%20barra%20m%C3%B3vil%20para%20mi%20evento%20en%20Ica." target="_blank" rel="noopener">Escríbenos al 961 655 162</a>
+      <a class="btn btn-s" href="#cotizador">Usar el cotizador</a>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><strong style="color:var(--marfil)">MR BAR • Barras para Eventos</strong> — Coctelería a donde vayas. Ica, Perú.</p>
-    <div class="redes">
-      <a href="https://wa.me/message/RHALDDLZT7MZG1" target="_blank" rel="noopener">WhatsApp 961 655 162</a>
-      <a href="https://www.instagram.com/mr.barside/" target="_blank" rel="noopener">Instagram @mr.barside</a>
-      <a href="https://www.tiktok.com/@mrbar2.0" target="_blank" rel="noopener">TikTok @mrbar2.0</a>
-      <!-- TODO: reemplazar por la URL real de la página de Facebook "MR BAR • Barras para Eventos" -->
-      <a href="https://www.facebook.com/search/top?q=MR%20BAR%20Barras%20para%20Eventos" target="_blank" rel="noopener">Facebook</a>
+    <div class="cols">
+      <div>
+        <img src="media/logo-mrbar.webp" alt="MR BAR" width="300" height="154" loading="lazy">
+        <p style="margin-top:12px"><strong style="color:var(--marfil)">MR BAR • Barras para Eventos</strong><br>Coctelería a donde vayas. Ica, Perú.</p>
+        <p style="margin-top:8px">Atención: lunes a domingo, 9:00 a. m. a 11:00 p. m.</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          <li><a data-wa="general" href="https://wa.me/51961655162?text=Hola%20MR%20BAR%2C%20quiero%20informaci%C3%B3n%20de%20la%20barra%20m%C3%B3vil%20para%20mi%20evento%20en%20Ica." target="_blank" rel="noopener">WhatsApp 961 655 162</a></li>
+          <li><a href="https://www.instagram.com/mr.barside/" target="_blank" rel="noopener">Instagram @mr.barside</a></li>
+          <li><a href="https://www.tiktok.com/@mrbar2.0" target="_blank" rel="noopener">TikTok @mrbar2.0</a></li>
+          <!-- TODO: reemplazar por la URL real de la página de Facebook "MR BAR • Barras para Eventos" -->
+          <li><a href="https://www.facebook.com/search/top?q=MR%20BAR%20Barras%20para%20Eventos" target="_blank" rel="noopener">Facebook · MR BAR • Barras para Eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>En esta página</h3>
+        <ul>
+          <li><a href="#paquetes">Paquetes y precios</a></li>
+          <li><a href="#cotizador">Cotizador</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="https://mrbar-asistente-5lcd.onrender.com/carta" target="_blank" rel="noopener">Carta digital de cócteles</a></li>
+        </ul>
+      </div>
     </div>
-    <p>Tomar bebidas alcohólicas en exceso es dañino. Servicio para mayores de 18 años.</p>
+    <div class="ley">
+      <p><strong>Tomar bebidas alcohólicas en exceso es dañino.</strong> Servicio para mayores de 18 años. A menores de edad se les sirve siempre sin alcohol.</p>
+      <p>© <span id="anio">2026</span> MR BAR. Precios en soles, sujetos a disponibilidad de fecha.</p>
+    </div>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/message/RHALDDLZT7MZG1" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1b1b1b" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+<div class="cta-m" id="ctaM"><a class="btn btn-p" href="#cotizador">Cotiza tu evento</a></div>
+<a class="wa-float" data-wa="general" href="https://wa.me/51961655162?text=Hola%20MR%20BAR%2C%20quiero%20informaci%C3%B3n%20de%20la%20barra%20m%C3%B3vil%20para%20mi%20evento%20en%20Ica." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al 961 655 162">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
 </a>
 
+<script>
+(function(){
+"use strict";
+var WA="51961655162";
+var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var REDUCE=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var AHORRO=!!(navigator.connection&&navigator.connection.saveData);
+var soles=function(n){return "S/ "+n.toLocaleString("es-PE")};
+
+/* ── Datos públicos (datos/base_conocimiento.md) ── */
+var PAQ={
+  basico:{n:"Básico",max:120,precio:450,cargo:50,min:3,tope:4,carta:"3 a 4 cócteles"},
+  estandar:{n:"Estándar",max:250,precio:550,cargo:70,min:4,tope:5,carta:"4 a 5 cócteles"},
+  premium:{n:"Premium",max:400,precio:720,cargo:100,min:1,tope:8,carta:"hasta 8 cócteles"}
+};
+var ORDEN=["basico","estandar","premium"];
+var HORA_EXTRA=100, VASOS_100=40, ADELANTO=50, HORAS_BASE=5, HORAS_MAX=12;
+var CON=["Chilcano clásico","Chilcano de maracuyá","Pisco Sour","Machu Picchu","Algarrobina","Mojito","Cuba Libre","Piña Colada","Daiquiri de fresa","Tequila Sunrise","Laguna Azul","Tinto de Verano"];
+var SIN=["Shirley Temple","Piña Colada sin alcohol","Limonada de maracuyá","Sunrise tropical"];
+
+/* ── Menú móvil ── */
+var mb=$("#menuBtn"), menu=$("#menu");
+function cierraMenu(){menu.hidden=true;mb.setAttribute("aria-expanded","false");mb.setAttribute("aria-label","Abrir menú")}
+mb.addEventListener("click",function(){var a=menu.hidden;menu.hidden=!a;mb.setAttribute("aria-expanded",String(a));mb.setAttribute("aria-label",a?"Cerrar menú":"Abrir menú")});
+$$("a",menu).forEach(function(a){a.addEventListener("click",cierraMenu)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!menu.hidden){cierraMenu();mb.focus()}});
+
+/* ── Progreso de lectura + CTA móvil ── */
+var prog=$("#prog"), ctaM=$("#ctaM"), calcEl=$("#calc"), tick=false;
+function alScroll(){
+  tick=false;
+  var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+  prog.style.transform="scaleX("+(max>0?h.scrollTop/max:0)+")";
+  var r=calcEl.getBoundingClientRect(), enCalc=r.top<innerHeight*0.8&&r.bottom>innerHeight*0.2;
+  ctaM.classList.toggle("ver",h.scrollTop>520&&!enCalc&&h.scrollTop<max-200);
+}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(alScroll)}},{passive:true});
+alScroll();
+
+/* ── Aparición al hacer scroll, contadores y navegación activa ── */
+function cuenta(el){
+  var fin=+el.dataset.cuenta; if(REDUCE||!fin){return}
+  var t0=null, dur=900;
+  function paso(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur);el.textContent=Math.round(fin*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(paso)}
+  el.textContent="0";requestAnimationFrame(paso);
+}
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");var c=e.target.querySelector("[data-cuenta]");if(c)cuenta(c);io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  $$(".rev:not(.in)").forEach(function(el){io.observe(el)});
+  var enl=$$(".nav a");
+  var ioN=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){enl.forEach(function(a){a.classList.toggle("act",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});
+  $$("main section[id]").forEach(function(s){ioN.observe(s)});
+}else{$$(".rev").forEach(function(el){el.classList.add("in")})}
+
+/* ── Video del inicio ── */
+var hv=$("#heroVid"), hc=$("#heroCtl");
+var ICO_PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>', ICO_PAUSA='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+function pintaCtl(){var p=hv.paused;hc.innerHTML=p?ICO_PLAY:ICO_PAUSA;hc.setAttribute("aria-label",p?"Reproducir video":"Pausar video");hc.setAttribute("aria-pressed",String(!p))}
+hv.addEventListener("play",pintaCtl);hv.addEventListener("pause",pintaCtl);
+hc.addEventListener("click",function(){if(hv.paused){hv.play().catch(function(){})}else{hv.pause();hv.dataset.manual="1"}});
+if(!REDUCE&&!AHORRO){
+  var arranca=function(){hv.play().catch(function(){})};
+  if(document.readyState==="complete")arranca();else addEventListener("load",arranca);
+}
+
+/* ── Galería: reproducción al entrar en pantalla, filtros y visor ── */
+var tiles=$$(".tile");
+if("IntersectionObserver" in window&&!REDUCE&&!AHORRO){
+  var ioV=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.45});
+  $$(".tile video").forEach(function(v){ioV.observe(v)});
+  var ioH=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting){hv.pause()}else if(!hv.dataset.manual){hv.play().catch(function(){})}})},{threshold:.2});
+  ioH.observe(hv);
+}
+$$(".filtros button").forEach(function(b){b.addEventListener("click",function(){
+  $$(".filtros button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
+  var f=b.dataset.f;
+  tiles.forEach(function(t){var ver=f==="todo"||t.dataset.t===f;t.hidden=!ver;t.classList.remove("sal");if(ver){t.classList.add("in");void t.offsetWidth;t.classList.add("sal")}});
+})});
+var lb=$("#lb"), lbF=$("#lbF"), lbC=$("#lbC"), lbN=$("#lbN"), idx=0, origen=null;
+function visibles(){return tiles.filter(function(t){return !t.hidden})}
+function pinta(){
+  var l=visibles(), t=l[idx]; if(!t)return;
+  lbF.innerHTML="";
+  var el;
+  if(t.dataset.t==="video"){
+    el=document.createElement("video");el.src=t.dataset.src;el.poster=t.dataset.poster;el.muted=true;el.loop=true;el.playsInline=true;el.controls=true;el.setAttribute("playsinline","");el.setAttribute("aria-label","Video sin sonido: "+t.dataset.cap);
+    if(!REDUCE)el.autoplay=true;
+  }else{
+    el=document.createElement("img");el.src=t.dataset.src;el.alt=(t.querySelector("img")||{}).alt||t.dataset.cap;el.width=+t.dataset.w;el.height=+t.dataset.h;
+  }
+  lbF.appendChild(el);
+  lbC.textContent=t.dataset.cap;lbN.textContent=(idx+1)+" / "+l.length;
+}
+function mueve(d){var n=visibles().length;idx=(idx+d+n)%n;pinta()}
+tiles.forEach(function(t){t.addEventListener("click",function(){origen=t;idx=visibles().indexOf(t);pinta();if(lb.showModal)lb.showModal();else lb.setAttribute("open","")})});
+$("#lbX").addEventListener("click",function(){lb.close()});
+$("#lbA").addEventListener("click",function(){mueve(-1)});
+$("#lbS").addEventListener("click",function(){mueve(1)});
+lb.addEventListener("click",function(e){if(e.target===lb||e.target.classList.contains("lb-med")||e.target===lbF)lb.close()});
+lb.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")mueve(-1);if(e.key==="ArrowRight")mueve(1)});
+lb.addEventListener("close",function(){lbF.innerHTML="";if(origen)origen.focus()});
+var tx=null;
+lb.addEventListener("touchstart",function(e){tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>50)mueve(d<0?1:-1)},{passive:true});
+
+/* ── Carta ── */
+var elegidos=[];
+function chip(nombre){var b=document.createElement("button");b.type="button";b.textContent=nombre;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){var i=elegidos.indexOf(nombre);if(i>-1){elegidos.splice(i,1)}else{elegidos.push(nombre)}b.setAttribute("aria-pressed",String(i===-1));pintaCarta();calcula()});return b}
+CON.forEach(function(n){$("#panCon").appendChild(chip(n))});
+SIN.forEach(function(n){$("#panSin").appendChild(chip(n))});
+var tabs=[$("#tabCon"),$("#tabSin")], pans=[$("#panCon"),$("#panSin")];
+function tab(i,foco){tabs.forEach(function(t,k){t.setAttribute("aria-selected",String(k===i));t.tabIndex=k===i?0:-1;pans[k].hidden=k!==i});if(foco)tabs[i].focus()}
+tabs.forEach(function(t,i){t.addEventListener("click",function(){tab(i)});t.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();tab(1-i,true)}})});
+function pintaCarta(){
+  var p=PAQ[estado().paq], n=elegidos.length, info=$("#cartaInfo"), ol=$("#cartaLista");
+  var txt="Paquete "+p.n+": "+p.carta+". Llevas "+n+".";
+  if(n>p.tope){var sig=ORDEN[ORDEN.indexOf(estado().paq)+1];txt+=sig?" Para ofrecer más de "+p.tope+", te conviene el "+PAQ[sig].n+".":" El Premium permite hasta 8; el resto lo vemos por WhatsApp."}
+  info.textContent=txt;
+  $("#cartaBar").style.width=Math.min(100,n/p.tope*100)+"%";
+  ol.innerHTML="";elegidos.forEach(function(c){var li=document.createElement("li");li.textContent=c;ol.appendChild(li)});
+  ol.hidden=n===0;$("#cartaVacio").hidden=n>0;
+}
+
+/* ── Cotizador ── */
+var inv=$("#inv"), horas=HORAS_BASE, f=$("#fCalc");
+function estado(){
+  return {evento:f.evento.value,inv:+inv.value,paq:f.paq.value,horas:horas,mod:f.mod.value,vasos:$("#vasos").checked,mozos:$("#mozos").checked,fecha:$("#fecha").value,zona:$("#zona").value};
+}
+function recomendado(n){return n<=PAQ.basico.max?"basico":n<=PAQ.estandar.max?"estandar":"premium"}
+function fechaLarga(s){var p=s.split("-");if(p.length!==3)return "";var d=new Date(+p[0],+p[1]-1,+p[2]);return d.toLocaleDateString("es-PE",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+var totalPrev=null;
+function calcula(){
+  var n=+inv.value, rec=recomendado(n), iRec=ORDEN.indexOf(rec);
+  // Los paquetes que no alcanzan para esa cantidad de invitados se desactivan
+  $$("input[name=paq]").forEach(function(r){r.disabled=ORDEN.indexOf(r.value)<iRec});
+  var ajustado=false;
+  if(ORDEN.indexOf(f.paq.value)<iRec){f.paq.value=rec;ajustado=true}
+  var e=estado(), p=PAQ[e.paq];
+  $("#invOut").textContent=n;
+  inv.style.setProperty("--p",((n-inv.min)/(inv.max-inv.min)*100)+"%");
+  var packs=Math.ceil(n/100);
+  $("#vasosTxt").textContent=packs+(packs===1?" paquete":" paquetes")+" de 100 = "+soles(packs*VASOS_100);
+  $("#hOut").textContent=horas+" horas";
+  $("#hMenos").disabled=horas<=HORAS_BASE;$("#hMas").disabled=horas>=HORAS_MAX;
+  $("#paqAyuda").textContent=(ajustado?"Para "+n+" invitados corresponde el "+p.n+". ":"")+p.n+": hasta "+p.max+" invitados, carta de "+p.carta+".";
+  $("#modAyuda").textContent=e.mod==="completo"?"Servicio completo: insumos a precio de boleta + cargo de compra y movilidad de "+soles(p.cargo)+". Cero preocupación por los insumos.":"Te enviamos la lista de insumos calculada cuando separas tu barra.";
+  $("#rec").textContent=e.paq===rec?"Recomendado para "+n+" invitados: paquete "+p.n+".":"Elegiste "+p.n+" (para "+n+" invitados alcanza el "+PAQ[rec].n+").";
+
+  var extra=(horas-HORAS_BASE)*HORA_EXTRA, vasos=e.vasos?packs*VASOS_100:0, cargo=e.mod==="completo"?p.cargo:0;
+  var total=p.precio+extra+vasos+cargo;
+  var L=[["Paquete "+p.n+" (5 horas)",soles(p.precio)]];
+  if(extra)L.push([(horas-HORAS_BASE)+(horas-HORAS_BASE===1?" hora adicional":" horas adicionales"),soles(extra)]);
+  if(vasos)L.push([packs*100+" vasos",soles(vasos)]);
+  if(cargo){L.push(["Compra y movilidad de insumos",soles(cargo)]);L.push(["Insumos","a precio de boleta","inf"])}
+  if(e.mozos)L.push(["Mozos","precio en la llamada","inf"]);
+  var ul=$("#lineas");ul.innerHTML="";
+  L.forEach(function(l){var li=document.createElement("li");if(l[2])li.className=l[2];var a=document.createElement("span"),b=document.createElement("span");a.textContent=l[0];b.textContent=l[1];li.appendChild(a);li.appendChild(b);ul.appendChild(li)});
+  var tEl=$("#total");tEl.textContent=soles(total);
+  if(totalPrev!==null&&totalPrev!==total&&!REDUCE){tEl.classList.remove("pum");void tEl.offsetWidth;tEl.classList.add("pum")}
+  totalPrev=total;
+  $("#saldo").textContent=soles(total-ADELANTO);
+  var pend=[];if(cargo)pend.push("insumos");if(e.mozos)pend.push("mozos");
+  $("#masIns").textContent=pend.length?" + "+pend.join(" y "):"";
+
+  var m=["Hola MR BAR, quiero cotizar una barra móvil:","• Evento: "+e.evento];
+  if(e.fecha)m.push("• Fecha: "+fechaLarga(e.fecha));
+  m.push("• Zona: "+e.zona,"• Invitados: "+n,"• Paquete: "+p.n+" ("+soles(p.precio)+")","• Horas: "+horas+(extra?" ("+soles(extra)+" por horas adicionales)":""));
+  m.push("• Insumos: "+(e.mod==="completo"?"servicio completo, que MR BAR los compre (cargo "+soles(cargo)+" + insumos según boleta)":"los pongo yo (solo servicio)"));
+  if(vasos)m.push("• Vasos: "+packs*100+" ("+soles(vasos)+")");
+  if(e.mozos)m.push("• Mozos: sí, quiero saber el precio");
+  if(elegidos.length)m.push("• Cócteles que me interesan: "+elegidos.join(", "));
+  m.push("Total referencial: "+soles(total)+(pend.length?" + "+pend.join(" y "):""),"¿Tienen disponibilidad?");
+  $("#waCalc").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m.join("\n"));
+  pintaCarta();
+}
+f.addEventListener("input",calcula);f.addEventListener("change",calcula);
+$("#hMas").addEventListener("click",function(){if(horas<HORAS_MAX){horas++;calcula()}});
+$("#hMenos").addEventListener("click",function(){if(horas>HORAS_BASE){horas--;calcula()}});
+$$("[data-elige]").forEach(function(a){a.addEventListener("click",function(){
+  var k=a.dataset.elige, n=+inv.value;
+  if(n>PAQ[k].max)inv.value=PAQ[k].max;
+  f.paq.value=k;calcula();
+  var r=$("input[name=paq][value="+k+"]");if(r&&!r.disabled)r.checked=true;calcula();
+})});
+var hoy=new Date();$("#fecha").min=hoy.getFullYear()+"-"+String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
+$("#anio").textContent=hoy.getFullYear();
+calcula();
+
+/* ── Preguntas: una abierta a la vez, con animación ── */
+var dets=$$(".faq details");
+dets.forEach(function(d){
+  var s=d.querySelector("summary"), r=d.querySelector(".resp");
+  s.addEventListener("click",function(e){
+    if(REDUCE||!r.animate){dets.forEach(function(o){if(o!==d)o.open=false});return}
+    e.preventDefault();
+    if(d.open){
+      var a=r.animate({height:[r.offsetHeight+"px","0px"],opacity:[1,0]},{duration:240,easing:"ease-in"});
+      a.onfinish=function(){d.open=false};
+    }else{
+      dets.forEach(function(o){if(o!==d)o.open=false});
+      d.open=true;
+      r.animate({height:["0px",r.offsetHeight+"px"],opacity:[0,1]},{duration:300,easing:"cubic-bezier(.2,.8,.2,1)"});
+    }
+  });
+});
+})();
+</script>
 </body>
 </html>
